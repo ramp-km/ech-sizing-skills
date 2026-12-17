@@ -1,0 +1,26 @@
+<section id="architecture">
+<div class="head"><p class="eyebrow">Elastic Cloud Hosted · Enterprise · Elastic Direct</p><h2>ECH deployment architecture</h2></div>
+<div class="chips">
+<div class="chip"><p class="k">Provider</p><p class="v">AWS</p></div>
+<div class="chip"><p class="k">Region</p><p class="v">ap-south-1 (Mumbai)</p></div>
+<div class="chip"><p class="k">Availability zones</p><p class="v">3 (data and Kibana in 2)</p></div>
+<div class="chip"><p class="k">Cluster total</p><p class="v">131 GB RAM · ≈70 vCPU · ≈3.5 TB</p></div>
+</div>
+<div class="azs">
+<div class="az"><h3>Availability zone 1</h3>
+<div class="n n-data"><p class="nt">Data · aws.es.datahot.c6gd</p><p>60 GB RAM · 32 vCPU · 1.6 TB</p></div>
+<div class="n n-master"><p class="nt">Master · aws.es.master.c6gd</p><p>1 GB RAM · ≈0.5 vCPU · ≈27 GB</p></div>
+<div class="n n-kib"><p class="nt">Kibana · aws.kibana.c6gd</p><p>4 GB RAM · ≈2.1 vCPU · ≈108 GB</p></div>
+<div class="n-opt"><p>ML and Integrations / Fleet Server: not provisioned. If added, 1 AZ only.</p></div>
+</div>
+<div class="az"><h3>Availability zone 2</h3>
+<div class="n n-data"><p class="nt">Data · aws.es.datahot.c6gd</p><p>60 GB RAM · 32 vCPU · 1.6 TB</p></div>
+<div class="n n-master"><p class="nt">Master · aws.es.master.c6gd</p><p>1 GB RAM · ≈0.5 vCPU · ≈27 GB</p></div>
+<div class="n n-kib"><p class="nt">Kibana · aws.kibana.c6gd</p><p>4 GB RAM · ≈2.1 vCPU · ≈108 GB</p></div>
+</div>
+<div class="az"><h3>Availability zone 3</h3>
+<div class="n n-master"><p class="nt">Master · aws.es.master.c6gd</p><p>1 GB RAM · ≈0.5 vCPU · ≈27 GB</p></div>
+</div>
+</div>
+<aside>Data tier: two aws.es.datahot.c6gd nodes of 60 GB RAM, one in each of two zones. Master: 3 GB in total, split as three 1 GB nodes across three zones. Kibana: 8 GB in total, split as two 4 GB nodes across two zones. ML and Integrations / Fleet Server nodes are not provisioned (the sheet’s coordinating node is treated as the Integrations / Fleet Server); if they are added they stay in a single zone. Master and Kibana vCPU and storage are derived from the c6gd ratios, so they are approximate.</aside>
+</section>

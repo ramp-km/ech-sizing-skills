@@ -1,0 +1,18 @@
+<section id="sizing">
+<div class="head"><p class="eyebrow">Search – LEX · Mumbai</p><h2>Sizing considerations</h2></div>
+<h3>Lexical search</h3>
+<div class="row">
+<div class="card"><p class="big">13M</p><p class="lab">Documents</p></div>
+<div class="card"><p class="big">5 <small>KB</small></p><p class="lab">Average doc size</p></div>
+<div class="card"><p class="big">6,300<small>/s</small></p><p class="lab">Peak query + ingest operations</p></div>
+<div class="card"><p class="big">15 <small>ms</small></p><p class="lab">Average query processing time</p></div>
+</div>
+<h3>Disk BBQ vector search</h3>
+<div class="row">
+<div class="card"><p class="big">13M</p><p class="lab">Vectors</p></div>
+<div class="card"><p class="big">1</p><p class="lab">Vector per doc (chunks)</p></div>
+<div class="card"><p class="big">1,024</p><p class="lab">Dimensions</p></div>
+<div class="card"><p class="big">Disk</p><p class="lab">BBQ index type</p></div>
+</div>
+<aside>Lexical search inputs: 13 million documents at 5 KB, 6,300 peak operations per second and a 15 ms average query time (the sheet notes the customer input was 10 to 12 ms). Disk BBQ inputs: 13 million vectors, one vector per document, 1,024 dimensions.</aside>
+</section>
